@@ -1,4 +1,4 @@
-// Factorial of a number n
+// Calculate the factorial of a given number
 #include <stdio.h>
 #include <conio.h>
 int main()
