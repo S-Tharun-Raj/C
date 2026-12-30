@@ -1,4 +1,4 @@
-
+// Calculate the sum of the first N natural numbers
 #include<stdio.h>
 #include<conio.h>
 int main()
