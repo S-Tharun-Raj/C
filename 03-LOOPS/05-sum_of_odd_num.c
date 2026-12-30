@@ -1,4 +1,4 @@
-
+// Calculate the sum of odd numbers from 1 to N
 #include <stdio.h>
 #include <conio.h>
 int main()
