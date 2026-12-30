@@ -1,4 +1,4 @@
-// Multiplication Table
+// Print the multiplication table of a given number
 #include <stdio.h>
 #include <conio.h>
 int main()
