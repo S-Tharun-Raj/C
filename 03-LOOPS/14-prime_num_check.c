@@ -1,4 +1,4 @@
-// 
+// Check whether a given integer is a prime number
 #include <stdio.h>
 int main()
 {
