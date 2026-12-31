@@ -1,0 +1,17 @@
+// Program to check wether the number is even or odd
+#include<stdio.h>
+int main()
+{
+    int n;
+    printf("Enter a number :");
+    scanf("%d",&n);
+
+    if(n%2==0)
+    {
+        printf("Number is even.");
+    }else
+    {
+        printf("Number is odds.");
+    }
+    return 0;
+}
