@@ -1,4 +1,4 @@
-//
+// Print all prime numbers within a given range
 #include <stdio.h>
 int main()
 {
