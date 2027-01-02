@@ -1,4 +1,4 @@
-// 
+// Take two numbers as input and print their difference.
 #include <stdio.h>
 int main()
 {
