@@ -1,4 +1,4 @@
-// Program to print 'Hello, World!'
+// Write a program to print "Hello, World!" to the console.
 #include<stdio.h>
 int main()
 {
