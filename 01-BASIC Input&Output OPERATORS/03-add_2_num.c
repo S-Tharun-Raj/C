@@ -1,6 +1,6 @@
 // Take two numbers as input and print their sum.
 #include <stdio.h>
-int main()
+int main() 
 {
     int a,b;
     printf("Enter the value of a :");
