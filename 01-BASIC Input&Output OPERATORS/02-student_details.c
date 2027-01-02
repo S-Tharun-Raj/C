@@ -1,4 +1,4 @@
-// 
+// Write a program to display your name, age, and branch using printf statements.
 #include <stdio.h>
 int main()
 {
