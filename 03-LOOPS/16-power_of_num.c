@@ -1,4 +1,4 @@
-// 
+// Calculate the power of a number (base^exponent) using a loop
 #include <stdio.h>
 int main()
 {
